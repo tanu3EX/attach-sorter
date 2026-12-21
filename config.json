@@ -1,0 +1,17 @@
+{
+  "watch_dir": "",
+  "date_prefix": true,
+  "default_folder": "その他",
+  "rules": [
+    {"name": "請求書", "keywords": ["請求書", "invoice", "請求"], "folder": "請求書"},
+    {"name": "見積書", "keywords": ["見積", "quotation", "estimate"], "folder": "見積書"},
+    {"name": "注文書", "keywords": ["注文書", "発注", "注文", "order"], "folder": "注文書"},
+    {"name": "納品書", "keywords": ["納品", "delivery"], "folder": "納品書"},
+    {"name": "領収書", "keywords": ["領収", "receipt"], "folder": "領収書"},
+    {"name": "契約書", "keywords": ["契約", "contract"], "folder": "契約書"},
+    {"name": "画像", "exts": [".jpg", ".jpeg", ".png", ".gif", ".webp", ".heic"], "folder": "画像"},
+    {"name": "表計算", "exts": [".xlsx", ".xls", ".csv"], "folder": "表計算"},
+    {"name": "文書", "exts": [".docx", ".doc", ".txt", ".md"], "folder": "文書"},
+    {"name": "PDF", "exts": [".pdf"], "folder": "PDF"}
+  ]
+}

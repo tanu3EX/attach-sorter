@@ -1,0 +1,5 @@
+*.exe
+*.zip
+test-out/
+log.txt
+.xsave-archive.txt
